@@ -1,6 +1,5 @@
 
 # Tema 2
-
 ### Integrantes:
 * Arthur Cardani TIA: 32011334
 * Amanda Lais Xavier TIA: 31949436
