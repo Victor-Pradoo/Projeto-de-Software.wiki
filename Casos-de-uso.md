@@ -7,12 +7,17 @@
 3)Atores:
 
 Cliente(que  busca o imóvel)
+
 Proprietário do imóvel(anunciante)
+
 Governo/receita federal(analise de dados)
 
 4)
+
 Cliente: Apresentação de dados e pagamento.
+
 Dono do imóvel: Apresentação de documentos e entrega de chave.
+
 Governo: Confirmação de dados.
 
 5)
