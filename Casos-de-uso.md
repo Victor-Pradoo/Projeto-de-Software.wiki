@@ -8,8 +8,10 @@
 -Cliente(que  busca o imóvel)
 -Proprietário do imóvel(anunciante)
 -Governo/receita federal(analise de dados)
--(Opcional) Creci, caso o proprietário deseja usar um corretor para ajudar a mostrar o imóvel.
 
 4)
-Cliente: 
+Cliente: Apresentação de dados e pagamento.
+Dono do imóvel: Apresentação de documentos e entrega de chave.
+Governo: Confirmação de dados.
 
+5)
