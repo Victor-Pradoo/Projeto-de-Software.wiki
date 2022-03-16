@@ -5,9 +5,9 @@
 É levado em primeiro lugar a certeza dos dados de ambos os usuários, tanto aqueles que procuram imóveis quanto os que apresentam, o pior acontecimento que pode ocorrer é uma fraude, isso é feito por meio da verificação de dados do governo(receita federal, creci, etc.). Logo  em seguida o contrato que responsabiliza o pagamento do cliente que busca o imóvel, caso o cliente não pague o aluguel a empresa pagara o proprietário, em busca de se manter a segurança e seriedade das transações, tendo o cliente arcar com as consequências do contrato depois. Dessa forma a empresa será reconhecida por não ter problemas judiciais.
 
 3)Atores:
--Cliente(que  busca o imóvel)
--Proprietário do imóvel(anunciante)
--Governo/receita federal(analise de dados)
+Cliente(que  busca o imóvel)
+Proprietário do imóvel(anunciante)
+Governo/receita federal(analise de dados)
 
 4)
 Cliente: Apresentação de dados e pagamento.
