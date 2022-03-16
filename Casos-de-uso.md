@@ -12,6 +12,8 @@ Proprietário do imóvel(anunciante)
 
 Governo/receita federal(analise de dados)
 
+Vista Imóveis
+
 # 4) Processos
 
 Cliente: Apresentação de dados e pagamento.
