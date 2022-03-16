@@ -24,7 +24,7 @@ Governo: Confirmação de dados.
 
 5)
 
-6)Dicionário:
+# 6)Dicionário:
 
 Análise/Aprovação de dados: comprovação por meio do banco de dados do governo que todos os documentos apresentados são verídicos
 
