@@ -29,6 +29,14 @@ Governo: Confirmação de dados.
 
 # 6)Dicionário
 
+Cliente: Indivíduo que deseja alugar um imóvel através da plataforma Vista Imóveis
+
+Proprietário: Indivíduo que deseja anunciar seu imóvel na plataforma Vista Imóveis para a mesma ser alugada
+
+Vista Imóveis: Empresa e provedora da plataforma 
+
+Governo: Órgão governamental que verificará a validade da documentação de do proprietário e cliente envolvidos.
+
 Análise/Aprovação de dados: comprovação por meio do banco de dados do governo que todos os documentos apresentados são verídicos
 
 Pagamento: efetuação de aluguéis mensais ou diários ao proprietário com intermediação.
