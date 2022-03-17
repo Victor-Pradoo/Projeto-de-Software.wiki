@@ -30,9 +30,16 @@ Governo: Confirmação de dados.
 
 Análise/Aprovação de dados: comprovação por meio do banco de dados do governo que todos os documentos apresentados são verídicos
 
-Pagamento: efetuação de aluguéis mensais ou diários ao proprietário com intermediação com taxa do software e seguro.
+Pagamento: efetuação de aluguéis mensais ou diários ao proprietário com intermediação.
+
+Pagamento de Taxa: Pagamento da taxa de serviço da plataforma
 
 Busca de imóveis/ preço e detalhes: o preço colocado pelo proprietário a alocação do imóvel e as características dele para que o cliente ache o que procura.
 
 Chave do imóvel: entrega de chave do imóvel ao cliente tendo que no fim do contrato ele retornara a chave com o imóvel no estado que lhe foi entregue.
 
+Verificação de Entrega da Chave: A Vista imóveis se compromete a verificar a entrega bem sucedida da chave do imóvel.
+
+Formulação de Contrato: Elaboração de um contrato com todas as especificações do negócio que será fechado entre o Proprietário, o Cliente e a Vista Imóveis.
+
+Assinatura do Contrato: Coleta da assinatura, tanto do cliente quanto do proprietário, concordando com cláusulas definidas pelo mesmo documento.
