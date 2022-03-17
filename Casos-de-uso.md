@@ -24,6 +24,8 @@ Governo: Confirmação de dados.
 
 # 5)Diagrama de caso de uso com processo
 
+![Caso de uso 2](https://user-images.githubusercontent.com/64490487/158711615-39749ada-aa7e-4d9c-8afc-87a986cdeb7c.JPG)
+
 # 6)Dicionário
 
 Análise/Aprovação de dados: comprovação por meio do banco de dados do governo que todos os documentos apresentados são verídicos
