@@ -1,0 +1,1 @@
+# Esquematização do Caso de Uso:
