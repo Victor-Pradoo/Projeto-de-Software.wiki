@@ -23,12 +23,17 @@ Caso o pagamento esteja atrasado ou a devolução da chave esteja pendente, amba
 Se o usuário clicar no botão de "reportar um problema", será direcionado a essa página em que deverá descrever qual a eventualidade ocorrida. O problema reportado será analisado pelo Vista Imóveis.
 
 ![waterfox_PqAvBl3Pzh](https://user-images.githubusercontent.com/100282290/161456084-e8f1d650-40c4-4e64-9881-af860f703723.png)
+![waterfox_P2AqoJRFJE](https://user-images.githubusercontent.com/100282290/161479023-d274494c-206d-4041-9049-79e4e275eb1a.png)
+![waterfox_mLPnoS3yRn](https://user-images.githubusercontent.com/100282290/161479026-abbb3958-668e-4f5f-bca0-8ce8597d5f19.png)
 
 
 #### Efetuar pagamento
 Nessa página o cliente insere suas informações e efetua o pagamento do aluguel.
 
-![waterfox_dHqCuI2uI3](https://user-images.githubusercontent.com/100282290/161456088-834af2fb-d009-4ff1-89d2-eba4e07d3285.png)
+![waterfox_dHqCuI2uI3](https://user-images.githubusercontent.com/100282290/161479108-2507cadc-fcc6-41a1-beea-52786dcccbec.png)
+![waterfox_HZ27mntFUs](https://user-images.githubusercontent.com/100282290/161479126-43b76190-1f3c-48e6-81e2-cf678faf457e.png)
+![waterfox_Akg1uqVjll](https://user-images.githubusercontent.com/100282290/161479051-18268d05-18d7-4359-9bb1-2708eeffd092.png)
+
 
 
 ### Proprietário
