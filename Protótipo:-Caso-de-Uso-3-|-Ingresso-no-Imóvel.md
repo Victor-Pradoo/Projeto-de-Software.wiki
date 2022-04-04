@@ -40,7 +40,7 @@ Aqui o proprietário visualiza informações gerais sobre os imóveis que coloco
 
 
 #### Meus imóveis - imóvel específico
-Nesta página o cliente recebe mais informações sobre o imóvel específico, incluindo o endereço e o estado do pagamento e das chaves, além de um contador de quantos dias de aluguel restam. Nesta página também o proprietário pode checar os pagamentos, contatar o cliente e confirmar que as chaves foram devolvidas.
+Nesta página o proprietário recebe mais informações sobre o imóvel específico, incluindo o endereço e o estado do pagamento e das chaves, além de um contador de quantos dias de aluguel restam. Nesta página também o proprietário pode checar os pagamentos, contatar o cliente e confirmar que as chaves foram devolvidas.
 Caso a entrega da chave esteja pendente, parte que é responsabilidade do proprietário, o proprietário é notificado pelo sistema.
 
 ![waterfox_7xicKEUZpj](https://user-images.githubusercontent.com/100282290/161455039-d471a326-b605-4898-980f-2bdfe8b9b3c5.png)
