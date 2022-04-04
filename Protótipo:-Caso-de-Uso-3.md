@@ -8,3 +8,10 @@
 ![waterfox_PM4p21Yicq](https://user-images.githubusercontent.com/100282290/161454634-471d2ca1-8e8f-4b60-a967-39c652d276c3.png)
 ![waterfox_dhoibvpaGG](https://user-images.githubusercontent.com/100282290/161454638-cc7bb99d-2259-489f-90dc-caa5e6bb4576.png)
 
+### Proprietário
+![waterfox_tzEepgATns](https://user-images.githubusercontent.com/100282290/161455036-81877a0c-5a2b-4e35-a523-dfa533a49795.png)
+![waterfox_7xicKEUZpj](https://user-images.githubusercontent.com/100282290/161455039-d471a326-b605-4898-980f-2bdfe8b9b3c5.png)
+![waterfox_TdaeQCKfKE](https://user-images.githubusercontent.com/100282290/161455046-3ea93eea-6c20-4ab2-8c81-d378f59c2122.png)
+![waterfox_sx51Db5L5r](https://user-images.githubusercontent.com/100282290/161455052-4f90d1e1-099b-4f98-a613-3f3de746188f.png)
+![waterfox_jOYYoK9g5o](https://user-images.githubusercontent.com/100282290/161455055-d31f9f31-0077-4b83-b57f-a6fa5857f8f5.png)
+
