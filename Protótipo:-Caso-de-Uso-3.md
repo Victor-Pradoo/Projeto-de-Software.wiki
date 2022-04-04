@@ -1,26 +1,35 @@
 (Amanda Laís | 31949436)
 
+
 ### Cliente
 #### Meus aluguéis - visão geral
 Aqui o cliente visualiza informações gerais sobre o imóvel que alugou (ou múltiplos imóveis se for o caso) e pode clicar em mais detalhes para receber mais informações.
+
 ![waterfox_jlJBUpnRll](https://user-images.githubusercontent.com/100282290/161454576-aa407a9b-d2e5-442f-b200-b0c1fbe80907.png)
+
 
 #### Meus aluguéis - imóvel específico
 Nesta página o cliente recebe mais informações sobre o imóvel específico, incluindo o endereço e o estado do pagamento e das chaves, além de um contador de quantos dias de aluguel restam. Nesta página também o cliente efetua os pagamentos, contata o proprietário, confirma que as chaves foram entregues e reporta eventualidades ao Vista Imóveis.
 Caso o pagamento esteja atrasado ou a devolução da chave esteja pendente, ambas responsabilidade do cliente, ele recebe uma notificação do sistema.
+
 ![waterfox_9LCu4U9R2H](https://user-images.githubusercontent.com/100282290/161454584-6fe2666c-9e8c-4e8e-a6ee-c11b5c99c5d1.png)
 ![waterfox_EBfxXe4652](https://user-images.githubusercontent.com/100282290/161454591-ee21929e-6a2d-4e91-b80e-cc1656c91926.png)
 ![waterfox_Y7NQYXNhMW](https://user-images.githubusercontent.com/100282290/161454599-38f8c5d5-8eef-4b17-8a51-85b04f311fd3.png)
 ![waterfox_PM4p21Yicq](https://user-images.githubusercontent.com/100282290/161454634-471d2ca1-8e8f-4b60-a967-39c652d276c3.png)
 ![waterfox_dhoibvpaGG](https://user-images.githubusercontent.com/100282290/161454638-cc7bb99d-2259-489f-90dc-caa5e6bb4576.png)
 
+
 #### Reportar um problema
 Se o usuário clicar no botão de "reportar um problema", será direcionado a essa página em que deverá descrever qual a eventualidade ocorrida. O problema reportado será analisado pelo Vista Imóveis.
+
 ![waterfox_PqAvBl3Pzh](https://user-images.githubusercontent.com/100282290/161456084-e8f1d650-40c4-4e64-9881-af860f703723.png)
+
 
 #### Efetuar pagamento
 Nessa página o cliente insere suas informações e efetua o pagamento do aluguel.
+
 ![waterfox_dHqCuI2uI3](https://user-images.githubusercontent.com/100282290/161456088-834af2fb-d009-4ff1-89d2-eba4e07d3285.png)
+
 
 ### Proprietário
 ![waterfox_tzEepgATns](https://user-images.githubusercontent.com/100282290/161455036-81877a0c-5a2b-4e35-a523-dfa533a49795.png)
