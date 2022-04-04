@@ -48,3 +48,5 @@ Caso a entrega da chave esteja pendente, parte que é responsabilidade do propri
 ![waterfox_sx51Db5L5r](https://user-images.githubusercontent.com/100282290/161455052-4f90d1e1-099b-4f98-a613-3f3de746188f.png)
 ![waterfox_jOYYoK9g5o](https://user-images.githubusercontent.com/100282290/161455055-d31f9f31-0077-4b83-b57f-a6fa5857f8f5.png)
 
+
+Observação: no software real cada ícone de casa seria uma foto do imóvel em questão.
