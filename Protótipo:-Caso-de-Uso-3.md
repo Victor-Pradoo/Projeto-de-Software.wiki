@@ -32,7 +32,17 @@ Nessa página o cliente insere suas informações e efetua o pagamento do alugue
 
 
 ### Proprietário
+
+#### Meus imóveis - visão geral
+Aqui o proprietário visualiza informações gerais sobre os imóveis que colocou para locação (ou múltiplos imóveis se for o caso) e pode clicar em mais detalhes para receber mais informações.
+
 ![waterfox_tzEepgATns](https://user-images.githubusercontent.com/100282290/161455036-81877a0c-5a2b-4e35-a523-dfa533a49795.png)
+
+
+#### Meus imóveis - imóvel específico
+Nesta página o cliente recebe mais informações sobre o imóvel específico, incluindo o endereço e o estado do pagamento e das chaves, além de um contador de quantos dias de aluguel restam. Nesta página também o proprietário pode checar os pagamentos, contatar o cliente e confirmar que as chaves foram devolvidas.
+Caso a entrega da chave esteja pendente, parte que é responsabilidade do proprietário, o proprietário é notificado pelo sistema.
+
 ![waterfox_7xicKEUZpj](https://user-images.githubusercontent.com/100282290/161455039-d471a326-b605-4898-980f-2bdfe8b9b3c5.png)
 ![waterfox_TdaeQCKfKE](https://user-images.githubusercontent.com/100282290/161455046-3ea93eea-6c20-4ab2-8c81-d378f59c2122.png)
 ![waterfox_sx51Db5L5r](https://user-images.githubusercontent.com/100282290/161455052-4f90d1e1-099b-4f98-a613-3f3de746188f.png)
