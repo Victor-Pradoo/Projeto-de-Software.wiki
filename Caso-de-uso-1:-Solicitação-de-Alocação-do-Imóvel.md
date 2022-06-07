@@ -8,8 +8,13 @@
 
 1. Ciente realiza o  login no site da Vista Imóveis
 2. Cliente identifica o imóvel que deseja alugar através do site
-3. 
-O Cliente identifica na plataforma Vista Imóveis o imóvel que deseja alugar e define o período que deseja se hospedar. A Empresa(Vista Imóveis) analisa o perfil do Cliente solicitante para verificar se o usuário realmente existe e comunica o Proprietário do imóvel sobre a solicitação. O proprietário então pode também verificar o paradeiro do cliente, por exemplo a avaliação do cliente como inquilino na plataforma, analisar se o aluguel do imóvel para aquele período de tempo está disponível, e aprovar a solicitação. Assim sendo, a Empresa(Vista Imóveis) pode comunicar o cliente e o Proprietário que a solicitação de alocação daquele imóvel foi aprovada.
+3. Cliente escolhe o período que deseja se estabelecer no imóvel
+4. Cliente envia a solicitação de reserva
+5. Vista Imóveis recebe a solicitação
+6. Vista Imóveis comunica o Proprietário
+7. Proprietário aprova a solicitação
+8. Proprietário comunica a Vista Imóveis
+9. Vista Imóveis comunica o Cliente sobre o status da solicitação
 
 # Fluxos Alternativos
 
