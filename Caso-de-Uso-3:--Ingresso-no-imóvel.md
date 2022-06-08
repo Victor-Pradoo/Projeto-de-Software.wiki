@@ -9,19 +9,17 @@ O cliente recebe a chave do proprietário e confirma ao Vista Imóveis que foi e
 
 |Ações do Ator|Ações do Sistema|
 |----|----|
-|1. Cliente recebe chave do proprietário| 2. Confirma que a chave foi recebida|
-|3. Cliente ingressa no imóvel| 5. Intermedia a transação|
-|4. Cliente efetua o pagamento do aluguel| 8. Confirma que a chave foi devolvida|
-|6. Cliente sai do imóvel na data estabelecida| |
-|7. Cliente devolve a chave ao proprietário| |
+|1. Cliente confirma recebimento da chave | 3. Intermedia a transação|
+|2. Cliente efetua o pagamento do aluguel| |
+|4. Proprietário confirma devolução da chave| |
 
 # Fluxos Alternativos
 
 **Fluxo alternativo - Passo 2: Não é confirmado o recebimento da chave**
 |Ações do Ator|Ações do Sistema|
 |----|----|
-|3. Proprietário entrega a chave |1. Contata o cliente |
-|4. Cliente confirma a entrega |2. Contata o proprietário |
+| |1. Contata o cliente |
+|2. Cliente confirma a recebimento da chave |3. Contata o proprietário |
 
 **Fluxo alternativo - Passo 3: Eventualidades durante a permanência no imóvel**
 |Ações do Ator|Ações do Sistema|
@@ -33,14 +31,14 @@ O cliente recebe a chave do proprietário e confirma ao Vista Imóveis que foi e
 **Fluxo alternativo - Passo 4: Eventualidade durante a permanência no imóvel**
 |Ações do Ator|Ações do Sistema|
 |----|----|
-|1. Cliente efetua o pagamento do aluguel | |
-|2. Cliente paga as taxas adicionais pela eventualidade | |
+|2. Cliente efetua o pagamento total |1. Sistema adiciona taxas adicionais ao valor |
+| | |
 
 **Fluxo alternativo - Passo 6: Cliente não sai na data estabelecida**
 |Ações do Ator|Ações do Sistema|
 |----|----|
-|3. Sai do imóvel |1. Notifica o proprietário |
-|4. Paga a multa |2. Notifica o cliente do valor da multa que pagará por dia adicional no imóvel|
+|3. Proprietário confirma devolução da chave |1. Notifica o proprietário |
+|4. Cliente efetua o pagamento |2. Notifica o cliente do valor da multa que pagará por dia adicional no imóvel|
 
 # Pré-Condição
 
