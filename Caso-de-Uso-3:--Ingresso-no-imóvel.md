@@ -18,8 +18,8 @@ O cliente recebe a chave do proprietário e confirma ao Vista Imóveis que foi e
 **Fluxo alternativo - Passo 2: Não é confirmado o recebimento da chave**
 |Ações do Ator|Ações do Sistema|
 |----|----|
-| |1. Contata o cliente |
-|2. Cliente confirma a recebimento da chave |3. Contata o proprietário |
+|2. Cliente confirma a recebimento da chave |1. Contata o cliente |
+| |3. Contata o proprietário |
 
 **Fluxo alternativo - Passo 3: Eventualidades durante a permanência no imóvel**
 |Ações do Ator|Ações do Sistema|
@@ -32,7 +32,6 @@ O cliente recebe a chave do proprietário e confirma ao Vista Imóveis que foi e
 |Ações do Ator|Ações do Sistema|
 |----|----|
 |2. Cliente efetua o pagamento total |1. Sistema adiciona taxas adicionais ao valor |
-| | |
 
 **Fluxo alternativo - Passo 6: Cliente não sai na data estabelecida**
 |Ações do Ator|Ações do Sistema|
